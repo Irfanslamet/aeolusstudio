@@ -670,10 +670,10 @@ main { position: relative; z-index: 10; }
   .brand-name { font-size: 14px; }
   .nav-links { display: none; }
   .header-cta { padding: 11px 14px; font-size: 11px; }
-  .hero { min-height: 92vh; min-height: 92svh; align-items: flex-end; padding: 0 24px 104px; }
+  .hero { min-height: 92vh; min-height: 92svh; align-items: flex-start; padding: 96px 24px 104px; }
   .hero-content { min-height: auto; }
   .hero-copy { width: 100%; }
-  .hero h1 { margin-top: 18px; font-size: clamp(48px, 13vw, 76px); }
+  .hero h1 { margin-top: 18px; font-size: clamp(40px, 11vw, 64px); }
   .hero-description { max-width: 360px; font-size: 14px; }
   .hero-stamp { top: 7%; right: -15px; width: 52vw; opacity: .48; transform: none; }
   .hero-stamp img { width: 55%; height: 55%; }
