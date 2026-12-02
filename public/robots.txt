@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aelouswebdev.my.id/sitemap.xml
+Sitemap: https://www.aelouswebdev.my.id/sitemap.xml
